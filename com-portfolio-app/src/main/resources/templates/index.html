@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Brijendra Pratap Singh</title>
+    <style>
+        /* Reset & Body Styling */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to bottom right, #e0f7fa, #e3f2fd);
+            color: #333;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #0d47a1;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: #ffeb3b;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            color: #0d47a1;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 650px;
+            color: #555;
+            line-height: 1.6;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #0d47a1;
+        }
+
+        /* Call to Action Button */
+        .cta {
+            margin-top: 25px;
+        }
+        .cta a {
+            background: #0d47a1;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: background 0.3s ease;
+        }
+        .cta a:hover {
+            background: #1565c0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a th:href="@{/}">Home</a>
+        <a th:href="@{/about}">About Me</a>
+        <a th:href="@{/education}">Education</a>
+        <a th:href="@{/skill}">Skills</a>
+        <a th:href="@{/contact}">Contact</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to My Portfolio</h1>
+        <p>
+            Hi, I’m <span class="highlight">Brijendra Pratap Singh</span> — 
+            a passionate <span class="highlight">Java Developer</span> with a love for building 
+            clean, scalable, and efficient web applications using modern 
+            frameworks like <span class="highlight">Spring Boot</span> and 
+            <span class="highlight">React.js</span>.  
+            Explore my portfolio to know more about my <strong>skills, education, and projects</strong>.
+        </p>
+        <div class="cta">
+            <a th:href="@{/contact}">Get in Touch</a>
+        </div>
+    </section>
+
+</body>
+</html>

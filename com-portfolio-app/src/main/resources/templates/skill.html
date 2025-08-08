@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills</title>
+    <link rel="stylesheet" th:href="@{/style.css}" />
+
+</head>
+<body>
+    <div class="skill-card">
+        <h1>Skills</h1>
+
+        <div class="skill-section">
+            <strong>Programming Languages</strong>
+            <ul>
+                <li>Java</li>
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>HTML/CSS</li>
+                <li>SQL</li>
+                <li>MS Excel</li>
+            </ul>
+        </div>
+
+        <div class="skill-section">
+            <strong>Backend & Web Development</strong>
+            <ul>
+                <li>Spring Boot</li>
+                <li>Spring JDBC</li>
+                <li>Spring MVC</li>
+                <li>JSP & Servlets</li>
+                <li>REST API Development</li>
+                <li>MongoDB</li>
+                <li>Express.js</li>
+                <li>React.js</li>
+                <li>Node.js</li>
+            </ul>
+        </div>
+
+        <div class="skill-section">
+            <strong>Tools & Platforms</strong>
+            <ul>
+                <li>Ecllipse</li>
+                <li>Git & GitHub</li>
+                <li>AWS</li>
+                <li>Postman</li>
+                <li>VS Code</li>
+            </ul>
+        </div>
+
+        <a th:href="@{/}" class="back-home">← Go Back Home</a>
+    </div>
+</body>
+</html>
